@@ -2,7 +2,7 @@
 
 ## Checklist
 1. Have ROS, Mavros, Mavproxy, screen and nano/vim installed.
-2. In your apm.launch file, make sure respawn mavros is set to true 
+2. In your apm.launch file (ideal path : `/opt/ros/melodic/share/mavros/launch/apm.launch` or just `roscd mavros`), make sure respawn mavros is set to true 
 ```xml
 <arg name="respawn_mavros" default="true"/>
 ```
