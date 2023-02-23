@@ -183,14 +183,6 @@ int transmit_power_override = 0;
 /* Manual Transmit Power Control */
 ```
 
-## Submitting patches
-
-1. Fork repo
-2. Do your patch in a topic branch
-3. Open a pull request on GH, or send it by email to `Magnus Bergmark <magnus.bergmark@gmail.com>`.
-4. I'll squash your commits when everything checks out and add it to `master`.
-
-## Copyright and licenses
 
 The original code is copyrighted, but I don't know by whom. The driver download does not contain license information; please open an issue if you are the copyright holder.
 
